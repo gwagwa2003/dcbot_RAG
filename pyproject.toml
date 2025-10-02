@@ -1,0 +1,40 @@
+[project]
+name = "dcbot-rag"
+version = "0.1.0"
+description = "Discord bot that answers questions using uploaded files via RAG"
+readme = "README.md"
+authors = [
+  { name = "GwaGwaWang" }
+]
+requires-python = ">=3.11"
+dependencies = [
+  "discord.py>=2.4.0",
+  "python-dotenv>=1.0.1",
+  "sentence-transformers>=3.0.0",
+  "chromadb>=0.5.3",
+  "tiktoken>=0.7.0",
+  "pypdf>=4.2.0",
+  "python-docx>=1.1.0",
+  "pandas>=2.2.0",
+  "numpy>=1.26.0",
+  "google-generativeai>=0.6.0",
+  "tenacity>=8.3.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+  "pytest-asyncio>=0.23.0",
+  "ruff>=0.5.0",
+  "black>=24.4.0"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=67", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.uv]
+package = true

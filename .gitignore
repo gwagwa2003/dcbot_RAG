@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+uv.lock
+.data/
+data/
+logs/
+.idea/
+.vscode/
